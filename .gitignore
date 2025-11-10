@@ -25,6 +25,5 @@ dist-ssr
 
 # Environment files
 .env
-.env.local
 mamannar-backend/.env
 mamannar-frontend/.env
